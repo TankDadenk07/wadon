@@ -1,3 +1,62 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+/* Azzera completamente i margini di impilamento per tutti gli elementi */
+.vis-item,
+.vis-item.vis-point,
+.vis-item.vis-dot,
+.vis-item.vis-box,
+.vis-item.vis-range {
+    margin-top: 0px !important;
+    margin-bottom: 0px !important;
+}
+
+/* Riduce al minimo l'altezza del riquadro del testo */
+.vis-item.vis-point .vis-item-content {
+    padding: 0px 4px !important;
+    line-height: 1.1 !important;
+}
+
+/* Se vuoi compattare ancora di più, riduci leggermente la dimensione del font */
+.vis-item.vis-point {
+    font-size: 0.9em !important;
+}
+
+/* Stile del riquadro principale */
+.callout[data-callout="scheda"] {
+    --callout-icon: none; 
+    background-color: var(--background-primary);
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* Stile del titolo (tutto maiuscolo e grigio chiaro) */
+.callout[data-callout="scheda"] .callout-title {
+    color: var(--text-muted);
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding-bottom: 10px;
+}
+
+/* Nasconde la prima riga della tabella (l'intestazione vuota) */
+.callout[data-callout="scheda"] thead {
+    display: none;
+}
+
+/* Rimuove i bordi interni e lo sfondo alternato della tabella */
+.callout[data-callout="scheda"] td {
+    border: none !important;
+    background-color: transparent !important;
+    padding: 8px 16px 8px 0;
+    vertical-align: top;
+}
+
+/* Regola la colonna di sinistra (il Nome) */
+.callout[data-callout="scheda"] tr td:first-child {
+    width: 30%;
+    color: var(--text-muted);
+}
+
