@@ -43,18 +43,38 @@
     };
   }
 
+  // Divide "Titolo | Descrizione" ignorando eventuali "|" dentro [[Nota|Alias]]
+  function splitTitleAndDesc(text) {
+    let bracketDepth = 0;
+    for (let i = 0; i < text.length; i++) {
+      if (text[i] === "[" && text[i + 1] === "[") {
+        bracketDepth++;
+        i++;
+      } else if (text[i] === "]" && text[i + 1] === "]" && bracketDepth > 0) {
+        bracketDepth--;
+        i++;
+      } else if (text[i] === "|" && bracketDepth === 0) {
+        return {
+          title: text.slice(0, i).trim(),
+          description: text.slice(i + 1).trim(),
+        };
+      }
+    }
+    return { title: text.trim(), description: "" };
+  }
+
   function parseChronosBlock(rawText) {
     const lines = rawText.split(/\r?\n/);
     const items = [];
     const periods = [];
 
     for (const rawLine of lines) {
-      const line = rawLine.trim();
+      const line = rawLine.replace(/[\u200B-\u200D\uFEFF]/g, "").trim();
       if (!line || line.startsWith(">")) continue;
 
       // Periodi / Ere: @ [inizio~fine] #colore Titolo | Descrizione opzionale
       const periodMatch = line.match(
-        /^@\s*\[([^\]]+)\]\s*(?:#([a-zA-Z0-9_-]+)\s*)?([^|]+?)(?:\s*\|\s*(.*))?$/
+        /^@\s*\[([^\]]+)\]\s*(?:#([a-zA-Z0-9_-]+)\s*)?(.+)$/
       );
       if (periodMatch) {
         const rangeParts = periodMatch[1].split("~");
@@ -62,36 +82,44 @@
         const end = rangeParts[1] ? parseChronosDate(rangeParts[1]) : null;
         if (!start) continue;
 
+        const { title, description } = splitTitleAndDesc(periodMatch[3]);
         const periodObj = {
           type: "period",
           start,
           end,
           hasTilde: periodMatch[1].includes("~"),
           color: resolveColor(periodMatch[2]),
-          title: periodMatch[3].trim(),
-          description: periodMatch[4] ? periodMatch[4].trim() : "",
+          title,
+          description,
         };
         items.push(periodObj);
         periods.push(periodObj);
         continue;
       }
 
-      // Eventi singoli: - [data] #colore_opzionale Titolo | Descrizione
+      // Eventi singoli (accetta -, –, —, −, *): - [data] #colore_opzionale Titolo | Descrizione
       const eventMatch = line.match(
-        /^-\s*\[([^\]]+)\]\s*(?:#([a-zA-Z0-9_-]+)\s*)?([^|]+?)(?:\s*\|\s*(.*))?$/
+        /^[-–—−*•]\s*\[([^\]]+)\]\s*(?:#([a-zA-Z0-9_-]+)\s*)?(.+)$/
       );
       if (eventMatch) {
-        const start = parseChronosDate(eventMatch[1]);
+        const rangeParts = eventMatch[1].split("~");
+        const start = parseChronosDate(rangeParts[0]);
+        const end = rangeParts[1] ? parseChronosDate(rangeParts[1]) : null;
         if (!start) continue;
 
+        const { title, description } = splitTitleAndDesc(eventMatch[3]);
         items.push({
           type: "event",
           start,
+          end,
           explicitColor: eventMatch[2] ? resolveColor(eventMatch[2]) : null,
-          title: eventMatch[3].trim(),
-          description: eventMatch[4] ? eventMatch[4].trim() : "",
+          title,
+          description,
         });
+        continue;
       }
+
+      console.warn("[Chronos] Riga non riconosciuta:", line);
     }
 
     // Ordina cronologicamente (a parità di data, il periodo precede l'evento)
@@ -165,11 +193,15 @@
             `;
           }
 
+          const dateLabel = item.end
+            ? `${escapeHtml(item.start.raw)} → ${escapeHtml(item.end.raw)}`
+            : escapeHtml(item.start.raw);
+
           return `
             <div class="chronos-event" style="--event-color: ${item.color};">
               <div class="chronos-dot"></div>
               <div class="chronos-card">
-                <div class="chronos-date">${escapeHtml(item.start.raw)}</div>
+                <div class="chronos-date">${dateLabel}</div>
                 <div class="chronos-title">${escapeHtml(item.title)}</div>
                 ${
                   item.description
