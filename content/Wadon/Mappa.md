@@ -3,6 +3,8 @@ title: Mappa di Wadon
 ---
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 
+<img id="wadon-map-source" src="Images/Map.webp" style="display: none;" />
+
 <div id="wadon-map" style="height: 800px; width: 100%; border-radius: 8px; border: 1px solid var(--lightgray); z-index: 1; background: #1a1a1a;"></div>
 <div id="wadon-measure" style="margin-top: 8px; font-size: 0.9em; color: var(--gray);">
   Clicca due punti sulla mappa per misurare la distanza (Scala: 1.5625 km/px).
@@ -12,7 +14,8 @@ title: Mappa di Wadon
   (function() {
     function initWadonMap() {
       const mapContainer = document.getElementById("wadon-map");
-      if (!mapContainer || mapContainer._leaflet_id) return;
+      const imgSource = document.getElementById("wadon-map-source");
+      if (!mapContainer || !imgSource || mapContainer._leaflet_id) return;
 
       const imgWidth = 7680;
       const imgHeight = 4320;
@@ -27,10 +30,11 @@ title: Mappa di Wadon
         zoomDelta: 0.5
       });
 
-      L.imageOverlay("/wadon/Images/Map.webp", bounds).addTo(map);
+      // Legge l'URL reale risolto direttamente da Quartz!
+      const resolvedUrl = imgSource.getAttribute("src");
+      L.imageOverlay(resolvedUrl, bounds).addTo(map);
       map.setView([imgHeight / 2, imgWidth / 2], -2);
 
-      // Aggiungi qui i tuoi marker
       const luoghi = [
         // { nome: "Capitale", coords: [2160, 3840], url: "/wadon/Wadon/Luogo" }
       ];
@@ -41,7 +45,6 @@ title: Mappa di Wadon
           .bindPopup(`<a href="${luogo.url}"><b>${luogo.nome}</b></a>`);
       });
 
-      // Misuratore distanze
       let punti = [];
       let linea = null;
       const infoBox = document.getElementById("wadon-measure");
