@@ -27,7 +27,7 @@ title: Mappa di Wadon
         zoomDelta: 0.5
       });
 
-      L.imageOverlay("/wadon/Images/Map.png", bounds).addTo(map);
+      L.imageOverlay("/wadon/Images/Map.webp", bounds).addTo(map);
       map.setView([imgHeight / 2, imgWidth / 2], -2);
 
       // Aggiungi qui i tuoi marker
