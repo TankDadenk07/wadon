@@ -23,6 +23,104 @@
     font-size: 0.9em !important;
 }
 
+// Chronos Timeline
+.wadon-chronos {
+  position: relative;
+  margin: 1.5rem 0;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--lightgray);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+
+  .chronos-period {
+    position: relative;
+    margin-left: -1.5rem;
+    padding: 0.65rem 0.95rem;
+    border-radius: 6px;
+    border-left: 4px solid var(--era-color);
+    background: color-mix(in srgb, var(--era-color) 12%, transparent);
+
+    .chronos-period-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .chronos-period-badge {
+      font-family: var(--codeFont);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      background: var(--era-color);
+      color: #ffffff;
+    }
+
+    .chronos-period-title {
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--dark);
+    }
+
+    .chronos-period-desc {
+      margin-top: 0.3rem;
+      font-size: 0.9rem;
+      color: var(--darkgray);
+    }
+  }
+
+  .chronos-event {
+    position: relative;
+
+    .chronos-dot {
+      position: absolute;
+      left: -1.88rem;
+      top: 0.45rem;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--event-color);
+      border: 2px solid var(--light);
+      box-shadow: 0 0 0 2px var(--event-color);
+    }
+
+    .chronos-card {
+      padding: 0.65rem 0.9rem;
+      border-radius: 6px;
+      border: 1px solid var(--lightgray);
+      background: var(--light);
+      transition: border-color 0.15s ease;
+
+      &:hover {
+        border-color: var(--event-color);
+      }
+    }
+
+    .chronos-date {
+      font-family: var(--codeFont);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--event-color);
+      margin-bottom: 0.15rem;
+    }
+
+    .chronos-title {
+      font-weight: 600;
+      font-size: 0.98rem;
+      color: var(--dark);
+    }
+
+    .chronos-desc {
+      margin-top: 0.25rem;
+      font-size: 0.9rem;
+      color: var(--darkgray);
+      line-height: 1.45;
+    }
+  }
+}
+
 /* Stile del riquadro principale */
 .callout[data-callout="scheda"] {
     --callout-icon: none; 

@@ -122,6 +122,7 @@ export default (() => {
             return resource
           }
         })}
+	<script src="/wadon/static/chronos.js" defer></script>
       </head>
     )
   }
