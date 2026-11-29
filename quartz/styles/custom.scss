@@ -60,11 +60,11 @@
     color: var(--text-muted);
 }
 
-// Colore grigio per [!info] (stile Callout Studio)
-.callout[data-callout="info"] {
-  --color: #8e8e93;
-  --border: #8e8e9344;
-  --bg: #8e8e9310;
+// Colore grigio per [!info] (sovrascrive il blu predefinito di Quartz)
+blockquote.callout[data-callout="info"] {
+  --color: #8e8e93 !important;
+  --border: #8e8e9344 !important;
+  --bg: #8e8e9310 !important;
 }
 
 // Callout personalizzato [!scheda] con icona lucide-sunset
