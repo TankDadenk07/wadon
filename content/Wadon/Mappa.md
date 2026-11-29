@@ -32,7 +32,7 @@ title: Mappa di Wadon
 
       // Legge l'URL reale risolto direttamente da Quartz!
       const resolvedUrl = imgSource.getAttribute("src");
-      L.imageOverlay("https://tankdadenk07.github.io/wadon/static/Map.webp", bounds).addTo(map);
+      L.imageOverlay("https://tankdadenk07.github.io/wadon/static/map.webp", bounds).addTo(map);
       map.setView([imgHeight / 2, imgWidth / 2], -2);
 
       const luoghi = [
