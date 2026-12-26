@@ -51,7 +51,7 @@
 >- riformulò l'istruzione
 > 
 >L'imperatore decise di mettere insieme anche un circolo di studiosi fidati, il Collegio d'Intelletto, con il compito di affiancarlo nelle discussioni e nelle decisioni di governo, fornendo conoscenze specialistiche, pareri e valutazioni sulle questioni sottoposte alla sua attenzione.
->Anche se giovane, l'imperatore era dotato di capacità di apprendimento molto elevate, essere seguito dal consigliere e del Collegio, aumentò notevolmente il suo pensiero critico e la sua capacità di ragionamento.
+>Anche se giovane, l'imperatore era dotato di capacità di apprendimento molto elevate, essere seguito dal consigliere e del Collegio aumentò notevolmente il suo pensiero critico e la sua capacità di ragionamento.
 >
 >Formò successivamente un'agenzia con il compito di raccogliere, verificare e trasmettere informazioni provenienti dai territori esterni all'Impero, la Raica.
 >L'obiettivo era creare una fitta rete di collaboratori (Nirikha) distribuiti nel resto del mondo per garantire all'impero un flusso costante di informazioni attendibili e aggiornate.
@@ -151,18 +151,76 @@
 >Dopo 4 mesi di ricostruzione e pianificazione la situazione nei villaggi era stabile, ma i villaggi non erano più separati come prima, operavano insieme come un unica comunità.
 >Il consiglio dei rifugiati prese una decisione, unire tutti i villaggi sotto un unico nome mettendo in comando l'Ohene e sotto di lui il consiglio dei rifugiati.
 >Klei non apprezzò l'idea, in quanto non credeva di essere all'altezza del compito, ma il consiglio dei rifugiati, con l'appoggio della gente, non fece passi indietro.
->Partirono 12 mesi di lavoro intenso, in cui venne costruita la capitale e delimitato un confine, con in programma di finire la costruzione di altre 4 città, lasciando alcuni villaggi abitabili.
->Alla fine dei 12 mesi di lavoro 3 delle 4 città programmate erano state completate, mentre la quarta era ancora in fase di costruzione. Tutto ciò fu possibile soltanto grazie all'aiuto e conoscenze magiche degli incantatori presenti.
->Inoltre le città erano di modiche dimensioni, niente di troppo stravagante, l'unica con più dettagli e cura fu la capitale, Kendeep.
+>Partirono 18 mesi di lavoro intenso, in cui venne costruita la capitale e delimitato un confine, con in programma di finire la costruzione di altre 4 città, lasciando alcuni villaggi abitabili.
+>Alla fine dei 18 mesi di lavoro 3 delle 4 città programmate erano state completate, mentre la quarta era ancora in fase di costruzione. Tutto ciò fu possibile soltanto grazie all'aiuto e conoscenze magiche degli incantatori presenti.
+>Inoltre le città erano di modiche dimensioni, l'unica con più dettagli e cura fu la capitale, Kendeep.
 > 
 >Durante questi mesi ovviamente non si pensava soltanto alla costruzione dei centri abitati, il consiglio dei rifugiati venne rinominato Alto Consiglio e si inizio a stipulare leggi e organi di governo.
 >L'Ohene aveva il compito di supervisionare e prendere decisioni, in quanto carica più alta del Regno. Su di lui si incentravano tutti e 3 i poteri, Legislativo, Esecutivo e Giudiziario.
 >L'Alto Consiglio divenne l'organo subordinato all'Ohene, con funzioni amministrative, decisionali, consultive e di revisione. Le decisioni di maggiore importanza sono soggette alla revisione dall'Ohene, mentre quelle di ordinaria amministrazione possono essere attuate autonomamente.
 >Il regime era quindi un regime autoritario, nonostante questo al popolo vennero concessi tutti i Diritti Umani, con leggi salde.
 > 
->L'Ohene, successivamente, sempre nell'arco dei 12 mesi, presentò a tutti ciò che programmava per il futuro di Kendeep. Programma che fu accolto con molto entusiasmo dalla comunità.
+>L'Ohene, successivamente, sempre nell'arco dei 18 mesi, presentò a tutti ciò che programmava per il futuro di Kendeep. Programma che fu accolto con molto entusiasmo dalla comunità.
 >La stessa settimana, dopo la fine ufficiale della costruzione della Capitale e dopo aver finito di stilare i documenti ufficiali, vennè festeggiata la nascità di Kendeep, il regno nascente.
 > 
 >Qualche settimana dopo, arrivò la richiesta di alleanza da parte della Compagnia della Triade. La proposta fu accolta positivamente, anche per motivi di scambio d'informazioni.
 
 ^4df9c3
+
+### Ristrutturazione del 280/281 C.E.
+L'economia aveva subito un duro colpo durante la Grande Guerra, l'inflazione era alle stelle, perciò le grandi potenze dovettero focalizzarsi sul rimettere in sesto il mercato e gestire l'inflazione.
+L'inflazione fu gestita attraverso fasi di riconiazione: durante la guerra iniziarono a essere coniate monete diluendo i metalli per evitare di appesantire il carico dello stato, ciò portò però ad un aumento dei prezzi.
+Vennero inviati degli addetti col compito di ritirare le monete "sporche" per sostituirle con monete effettive.
+
+In qualche mese di tempo, grazie a questa manovra il mercato iniziò a riprendersi.
+Per agevolare il tutto, le produzioni di armamenti furono fermate e piano piano le industrie tornarono a fabbricare i loro prodotti di origine.
+[[#^9f19fb|Lestania]] - [[#^e55a4f|Laversvain]] - [[#^cbe5e9|Azmer]] - [[#^91bd4d|Veilstrom]] - [[#^25a9f5|Kendeep]]
+
+>***Lestania***
+>La Collettiva dei Magi aveva fallito, la guerra fu una disfatta. Un conflitto inizialmente a favore del Fronte della Liberazione venne ribaltato completamente da un unica invenzione, il Loughan 51.
+>
+>Il governo iniziò a dipingere gli Azmeriani come "Fabbri di Guerra", affermando che il loro desiderio di distruzione era talmente grande da portarli a ideare un arma capace di ribaltare le sorti del conflitto.
+>Ciò portò l'attenzione delle masse nuovamente verso gli Azmeriani, piuttosto che focalizzarsi sul problema principale.
+>A differenza però del passato, questa volta però non c'era desiderio di vendetta, ma solamente odio.
+>
+>Successivamente, l'Impero si focalizzò sul restare al passo con le innovazioni, non poteva avviare processi di fabbricazione di armamenti, ma poteva effettuare ricerca e focalizzarsi sullo sviluppo della tecnologia interna.
+
+^9f19fb
+
+>***Laversvain***
+>Il conflitto non fu una completa disfatta per Laversvain, sì era stato costretto a indietreggiare per via della nuova arma, ma al contempo aveva inflitto duri colpi a tre importanti potenze mondiali: il regno di Kendeep, l'Impero di Azmer e la Compagnia della Triade.
+>Con l'Impero di Azmer che era l'obiettivo principale.
+>
+>Il popolo, anche se aveva perso la guerra, considerò il risultato una vittoria, l'Imperatrice Madre Ilveth Oldoran era stata vendicata.
+
+^e55a4f
+
+>***Azmer***
+>Finita la guerra, Obeliah si concentrò nuovamente sul completamento del quartiere universitario, voleva far diventare il suo impero un ritrovo di intellettuali, in modo da diventare un'importante potenza tecnologica.
+>
+>Il quartiere fu portato a termine il 15 Settembre 281 C.E.
+
+^cbe5e9
+
+>***Veilstrom***
+>La guerra aveva fatto comprendere a Dahilen che il suo impero, nonostante fosse il più esteso, dipendeva troppo dalla potenza magica, e una volta tolta le carte in tavola durante un conflitto cambiavano.
+>
+>Decise di inviare una proposta di collaborazione ad Azmer, in cui Veilstrom si impegnava a fornire conoscenze magiche, mentre Azmer a fornire conoscenze tecnologiche.
+>Azmer, volendo attirare studiosi di ogni campo, accettò, così da poter far praticare le arti magiche anche nel suo Impero.
+>
+>Finalizzato il trattato di collaborazione con Azmer, Veilstrom si adoperò per migliorare la qualità del suo esercito, iniziando una ricerca di implementazione magica con le loro conoscenze e la loro potenza magica.
+
+^91bd4d
+
+>***Kendeep***
+>Il regno aveva affrontato la prima guerra, ciò aveva reso l'Alto Consiglio e l'Ohene più consapevoli, grazie anche allo scambio di informazioni con l'Impero di Azmer.
+>
+>Si concentrarono sul rendere saldi i loro confini, aprire rotte di scambio e impostare catene di produzione.
+>Unendo le tradizioni crearono una loro identità propria.
+>Il regno completò il periodo di ricostruzione e riassestamento, compreso il progetto in corso da prima della guerra, verso il 12 Luglio del 281 C.E.
+>
+>Dopo quel periodo, l'Ohene si concentrò sul futuro del regno: essendo lui un medico, voleva che il regno diventasse un posto di studio e miglioramento delle arti mediche: magiche e non.
+>Vennero progettati istituti, ospedali e molto altro, il progetto continuò ad andare avanti, diventando operativo il 18 Marzo 282 C.E.
+
+^25a9f5
+
