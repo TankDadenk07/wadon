@@ -123,6 +123,7 @@ export default (() => {
           }
         })}
 	<script src="/wadon/static/chronos.js" defer></script>
+	<script src="/wadon/static/auto-index.js" defer></script>
       </head>
     )
   }
