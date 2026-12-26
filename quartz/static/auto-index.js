@@ -2,6 +2,16 @@
   // Cartelle da escludere dall'indice (in minuscolo, con "-" al posto degli spazi)
   var EXCLUDED_FOLDERS = ["tags"];
 
+  // Ordine personalizzato dei file: scrivi i titoli così come compaiono nell'indice.
+  // Maiuscole/minuscole non contano. Tutto ciò che non è in lista resta sotto in ordine alfabetico.
+  var CUSTOM_ORDER = [
+    "Piaga degli Spettri",
+    "Ristrutturazione",
+    "Pre-Guerra",
+    "La Grande Guerra",
+    "Progresso Tecnologico"
+  ];
+
   var LOWERCASE_WORDS = {
     di: true, del: true, dello: true, della: true, dei: true, degli: true, delle: true,
     da: true, dal: true, dallo: true, dalla: true, dai: true, dagli: true, dalle: true,
@@ -12,6 +22,26 @@
     il: true, lo: true, la: true, i: true, gli: true, le: true,
     un: true, uno: true, una: true
   };
+
+  function getCustomIndex(title) {
+    var normalized = String(title || "").trim().toLowerCase();
+    for (var i = 0; i < CUSTOM_ORDER.length; i++) {
+      if (String(CUSTOM_ORDER[i]).trim().toLowerCase() === normalized) {
+        return i;
+      }
+    }
+    return -1;
+  }
+
+  function compareItems(a, b) {
+    var idxA = getCustomIndex(a.title);
+    var idxB = getCustomIndex(b.title);
+
+    if (idxA !== -1 && idxB !== -1) return idxA - idxB;
+    if (idxA !== -1) return -1;
+    if (idxB !== -1) return 1;
+    return a.title.localeCompare(b.title, "it");
+  }
 
   function formatSegmentFromSlug(segment) {
     var decoded;
@@ -76,7 +106,7 @@
     var keys = Object.keys(data);
 
     for (var i = 0; i < keys.length; i++) {
-      var cleanSlug = keys[i].replace(/^\/+|\/+$/g, "");
+      var cleanSlug = keys[i].replace(/^\/+|\/+\$/g, "");
       if (!cleanSlug || cleanSlug.toLowerCase() === "index") continue;
 
       var parts = cleanSlug.split("/");
@@ -133,35 +163,4 @@
       var group = groups[folderKeys[j]];
       var heading = document.createElement("h3");
       heading.className = "auto-index-folder";
-      heading.textContent = group.label;
-      fragment.appendChild(heading);
-
-      var list = document.createElement("ul");
-      var items = group.items.sort(function (a, b) {
-        return a.title.localeCompare(b.title, "it");
-      });
-
-      for (var k = 0; k < items.length; k++) {
-        var li = document.createElement("li");
-        var link = document.createElement("a");
-        link.className = "internal";
-        link.href = items[k].href;
-        link.textContent = items[k].title;
-        li.appendChild(link);
-        list.appendChild(li);
-      }
-
-      fragment.appendChild(list);
-    }
-
-    container.textContent = "";
-    container.appendChild(fragment);
-  }
-
-  document.addEventListener("nav", renderAutoIndex);
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", renderAutoIndex);
-  } else {
-    renderAutoIndex();
-  }
-})();
+      heading.textContent =
