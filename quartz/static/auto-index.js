@@ -106,7 +106,7 @@
     var keys = Object.keys(data);
 
     for (var i = 0; i < keys.length; i++) {
-      var cleanSlug = keys[i].replace(/^\/+|\/+\$/g, "");
+      var cleanSlug = keys[i].replace(/^\/+|\/+$/g, "");
       if (!cleanSlug || cleanSlug.toLowerCase() === "index") continue;
 
       var parts = cleanSlug.split("/");
@@ -163,4 +163,33 @@
       var group = groups[folderKeys[j]];
       var heading = document.createElement("h3");
       heading.className = "auto-index-folder";
-      heading.textContent =
+      heading.textContent = group.label;
+      fragment.appendChild(heading);
+
+      var list = document.createElement("ul");
+      var items = group.items.sort(compareItems);
+
+      for (var k = 0; k < items.length; k++) {
+        var li = document.createElement("li");
+        var link = document.createElement("a");
+        link.className = "internal";
+        link.href = items[k].href;
+        link.textContent = items[k].title;
+        li.appendChild(link);
+        list.appendChild(li);
+      }
+
+      fragment.appendChild(list);
+    }
+
+    container.textContent = "";
+    container.appendChild(fragment);
+  }
+
+  document.addEventListener("nav", renderAutoIndex);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", renderAutoIndex);
+  } else {
+    renderAutoIndex();
+  }
+})();
